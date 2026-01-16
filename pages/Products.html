@@ -1,0 +1,1480 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Color Craze</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=arrow_right_alt"
+    />
+  </head>
+  <body>
+    <!-- Page Spinner -->
+    <div class="page-loader">
+      <div class="spinner-border" role="status" style="color: #00937d"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav
+      class="navbar navbar-expand-lg bg-body-tertiary"
+      style="
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        width: 100%;
+        z-index: 1000;
+        background: white;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        height: 80px;
+      "
+    >
+      <div class="container-fluid padding">
+        <a class="navbar-brand" href="../index.html"
+          ><img class="logo" src="../assets/Logo.png" alt="ColorCrazeLogo"
+        /></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0 padding-l gap-3">
+            <li class="nav-item">
+              <a class="nav-link active" href="../index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./Products.html">Products</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./About-Us.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./Contact-Us.html">Contact Us</a>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Search"
+            />
+            <button class="btn btn-outline-success" type="submit">
+              Search
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Cards -->
+    <div class="container">
+      <h1 class="text-center mb-5">Paint Colors</h1>
+
+      <div class="row">
+        <!-- Card 1 -->
+        <div class="col-md-4">
+          <div
+            class="paint-card"
+            data-bs-toggle="modal"
+            data-bs-target="#paintModal1"
+          >
+            <div
+              class="paint-color-preview"
+              style="
+                background: linear-gradient(135deg, #ff6b6b 0%, #ff8e8e 100%);
+              "
+            >
+              Color Preview
+            </div>
+            <div class="paint-card-content">
+              <h3 class="paint-name">Vibrant Red</h3>
+              <p class="paint-description">
+                A bold and energetic red perfect for creating dramatic accents.
+              </p>
+              <p class="paint-code">Code: VR-2024-001</p>
+              <button class="view-details-btn">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-4">
+          <div
+            class="paint-card"
+            data-bs-toggle="modal"
+            data-bs-target="#paintModal2"
+          >
+            <div
+              class="paint-color-preview"
+              style="
+                background: linear-gradient(135deg, #3b82f6 0%, #60a5fa 100%);
+              "
+            >
+              Color Preview
+            </div>
+            <div class="paint-card-content">
+              <h3 class="paint-name">Ocean Blue</h3>
+              <p class="paint-description">
+                A serene blue that brings calmness and elegance to any space.
+              </p>
+              <p class="paint-code">Code: OB-2024-002</p>
+              <button class="view-details-btn">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-4">
+          <div
+            class="paint-card"
+            data-bs-toggle="modal"
+            data-bs-target="#paintModal3"
+          >
+            <div
+              class="paint-color-preview"
+              style="
+                background: linear-gradient(135deg, #10b981 0%, #34d399 100%);
+              "
+            >
+              Color Preview
+            </div>
+            <div class="paint-card-content">
+              <h3 class="paint-name">Forest Green</h3>
+              <p class="paint-description">
+                A natural green that brings the outdoors into your home.
+              </p>
+              <p class="paint-code">Code: FG-2024-003</p>
+              <button class="view-details-btn">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-md-4">
+          <div
+            class="paint-card"
+            data-bs-toggle="modal"
+            data-bs-target="#paintModal4"
+          >
+            <div
+              class="paint-color-preview"
+              style="
+                background: linear-gradient(135deg, #f97316 0%, #fb923c 100%);
+              "
+            >
+              Color Preview
+            </div>
+            <div class="paint-card-content">
+              <h3 class="paint-name">Sunset Orange</h3>
+              <p class="paint-description">
+                A warm and inviting orange that radiates positive energy.
+              </p>
+              <p class="paint-code">Code: SO-2024-004</p>
+              <button class="view-details-btn">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col-md-4">
+          <div
+            class="paint-card"
+            data-bs-toggle="modal"
+            data-bs-target="#paintModal5"
+          >
+            <div
+              class="paint-color-preview"
+              style="
+                background: linear-gradient(135deg, #8b5cf6 0%, #a78bfa 100%);
+              "
+            >
+              Color Preview
+            </div>
+            <div class="paint-card-content">
+              <h3 class="paint-name">Royal Purple</h3>
+              <p class="paint-description">
+                An elegant purple that adds luxury and sophistication.
+              </p>
+              <p class="paint-code">Code: RP-2024-005</p>
+              <button class="view-details-btn">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col-md-4">
+          <div
+            class="paint-card"
+            data-bs-toggle="modal"
+            data-bs-target="#paintModal6"
+          >
+            <div
+              class="paint-color-preview"
+              style="
+                background: linear-gradient(135deg, #fbbf24 0%, #fcd34d 100%);
+              "
+            >
+              Color Preview
+            </div>
+            <div class="paint-card-content">
+              <h3 class="paint-name">Sunshine Yellow</h3>
+              <p class="paint-description">
+                A cheerful yellow that brightens up any room instantly.
+              </p>
+              <p class="paint-code">Code: SY-2024-006</p>
+              <button class="view-details-btn">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="col-md-4">
+          <div
+            class="paint-card"
+            data-bs-toggle="modal"
+            data-bs-target="#paintModal7"
+          >
+            <div
+              class="paint-color-preview"
+              style="
+                background: linear-gradient(135deg, #f472b6 0%, #fb7185 100%);
+              "
+            >
+              Color Preview
+            </div>
+            <div class="paint-card-content">
+              <h3 class="paint-name">Coral Pink</h3>
+              <p class="paint-description">
+                A soft and romantic pink perfect for cozy spaces.
+              </p>
+              <p class="paint-code">Code: CP-2024-007</p>
+              <button class="view-details-btn">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="col-md-4">
+          <div
+            class="paint-card"
+            data-bs-toggle="modal"
+            data-bs-target="#paintModal8"
+          >
+            <div
+              class="paint-color-preview"
+              style="
+                background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
+              "
+            >
+              Color Preview
+            </div>
+            <div class="paint-card-content">
+              <h3 class="paint-name">Midnight Navy</h3>
+              <p class="paint-description">
+                A deep navy that creates a sophisticated ambiance.
+              </p>
+              <p class="paint-code">Code: MN-2024-008</p>
+              <button class="view-details-btn">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 9 -->
+        <div class="col-md-4">
+          <div
+            class="paint-card"
+            data-bs-toggle="modal"
+            data-bs-target="#paintModal9"
+          >
+            <div
+              class="paint-color-preview"
+              style="
+                background: linear-gradient(135deg, #6ee7b7 0%, #86efac 100%);
+              "
+            >
+              Color Preview
+            </div>
+            <div class="paint-card-content">
+              <h3 class="paint-name">Mint Breeze</h3>
+              <p class="paint-description">
+                A refreshing mint that creates a calm atmosphere.
+              </p>
+              <p class="paint-code">Code: MB-2024-009</p>
+              <button class="view-details-btn">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 10 -->
+        <div class="col-md-4">
+          <div
+            class="paint-card"
+            data-bs-toggle="modal"
+            data-bs-target="#paintModal10"
+          >
+            <div
+              class="paint-color-preview"
+              style="
+                background: linear-gradient(135deg, #4b5563 0%, #6b7280 100%);
+              "
+            >
+              Color Preview
+            </div>
+            <div class="paint-card-content">
+              <h3 class="paint-name">Charcoal Gray</h3>
+              <p class="paint-description">
+                A versatile gray that complements any design style.
+              </p>
+              <p class="paint-code">Code: CG-2024-010</p>
+              <button class="view-details-btn">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 11 -->
+        <div class="col-md-4">
+          <div
+            class="paint-card"
+            data-bs-toggle="modal"
+            data-bs-target="#paintModal11"
+          >
+            <div
+              class="paint-color-preview"
+              style="
+                background: linear-gradient(135deg, #c084fc 0%, #d8b4fe 100%);
+              "
+            >
+              Color Preview
+            </div>
+            <div class="paint-card-content">
+              <h3 class="paint-name">Lavender Dream</h3>
+              <p class="paint-description">
+                A soothing lavender that promotes relaxation and peace.
+              </p>
+              <p class="paint-code">Code: LD-2024-011</p>
+              <button class="view-details-btn">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 12 -->
+        <div class="col-md-4">
+          <div
+            class="paint-card"
+            data-bs-toggle="modal"
+            data-bs-target="#paintModal12"
+          >
+            <div
+              class="paint-color-preview"
+              style="
+                background: linear-gradient(135deg, #dc2626 0%, #ea580c 100%);
+              "
+            >
+              Color Preview
+            </div>
+            <div class="paint-card-content">
+              <h3 class="paint-name">Terracotta Sunset</h3>
+              <p class="paint-description">
+                An earthy terracotta that adds warmth and character.
+              </p>
+              <p class="paint-code">Code: TS-2024-012</p>
+              <button class="view-details-btn">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 13 -->
+        <div class="col-md-4">
+          <div
+            class="paint-card"
+            data-bs-toggle="modal"
+            data-bs-target="#paintModal13"
+          >
+            <div
+              class="paint-color-preview"
+              style="
+                background: linear-gradient(135deg, #38bdf8 0%, #7dd3fc 100%);
+              "
+            >
+              Color Preview
+            </div>
+            <div class="paint-card-content">
+              <h3 class="paint-name">Sky Blue</h3>
+              <p class="paint-description">
+                A light blue reminiscent of clear summer skies.
+              </p>
+              <p class="paint-code">Code: SB-2024-013</p>
+              <button class="view-details-btn">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 14 -->
+        <div class="col-md-4">
+          <div
+            class="paint-card"
+            data-bs-toggle="modal"
+            data-bs-target="#paintModal14"
+          >
+            <div
+              class="paint-color-preview"
+              style="
+                background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);
+              "
+            >
+              Color Preview
+            </div>
+            <div class="paint-card-content">
+              <h3 class="paint-name">Golden Amber</h3>
+              <p class="paint-description">
+                A rich amber that adds warmth and opulence to any space.
+              </p>
+              <p class="paint-code">Code: GA-2024-014</p>
+              <button class="view-details-btn">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 15 -->
+        <div class="col-md-4">
+          <div
+            class="paint-card"
+            data-bs-toggle="modal"
+            data-bs-target="#paintModal15"
+          >
+            <div
+              class="paint-color-preview"
+              style="
+                background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+              "
+            >
+              <span style="color: #666">Color Preview</span>
+            </div>
+            <div class="paint-card-content">
+              <h3 class="paint-name">Pearl White</h3>
+              <p class="paint-description">
+                A classic white with a subtle pearl finish for timeless
+                elegance.
+              </p>
+              <p class="paint-code">Code: PW-2024-015</p>
+              <button class="view-details-btn">View Details</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 1: Vibrant Red -->
+    <div
+      class="modal fade"
+      id="paintModal1"
+      tabindex="-1"
+      aria-labelledby="paintModal1Label"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="paintModal1Label">Vibrant Red</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div
+              class="modal-color-preview"
+              style="
+                background: linear-gradient(135deg, #ff6b6b 0%, #ff8e8e 100%);
+              "
+            ></div>
+            <p class="text-muted">
+              A bold and energetic red perfect for creating dramatic accents.
+            </p>
+            <div class="color-details">
+              <div class="detail-item">
+                <div class="detail-label">Color Code</div>
+                <div class="detail-value">VR-2024-001</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Hex Code</div>
+                <div class="detail-value">#ff6b6b</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">RGB</div>
+                <div class="detail-value">255, 107, 107</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Finish</div>
+                <div class="detail-value">Matte</div>
+              </div>
+            </div>
+            <p class="mt-4 mb-0">
+              <strong>Application:</strong> Interior walls, accent features,
+              modern designs
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+            <button type="button" class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 2: Ocean Blue -->
+    <div
+      class="modal fade"
+      id="paintModal2"
+      tabindex="-1"
+      aria-labelledby="paintModal2Label"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="paintModal2Label">Ocean Blue</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div
+              class="modal-color-preview"
+              style="
+                background: linear-gradient(135deg, #3b82f6 0%, #60a5fa 100%);
+              "
+            ></div>
+            <p class="text-muted">
+              A serene blue that brings calmness and elegance to any space.
+            </p>
+            <div class="color-details">
+              <div class="detail-item">
+                <div class="detail-label">Color Code</div>
+                <div class="detail-value">OB-2024-002</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Hex Code</div>
+                <div class="detail-value">#3b82f6</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">RGB</div>
+                <div class="detail-value">59, 130, 246</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Finish</div>
+                <div class="detail-value">Satin</div>
+              </div>
+            </div>
+            <p class="mt-4 mb-0">
+              <strong>Application:</strong> Bedrooms, bathrooms, coastal themes
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+            <button type="button" class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 3: Forest Green -->
+    <div
+      class="modal fade"
+      id="paintModal3"
+      tabindex="-1"
+      aria-labelledby="paintModal3Label"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="paintModal3Label">Forest Green</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div
+              class="modal-color-preview"
+              style="
+                background: linear-gradient(135deg, #10b981 0%, #34d399 100%);
+              "
+            ></div>
+            <p class="text-muted">
+              A natural green that brings the outdoors into your home.
+            </p>
+            <div class="color-details">
+              <div class="detail-item">
+                <div class="detail-label">Color Code</div>
+                <div class="detail-value">FG-2024-003</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Hex Code</div>
+                <div class="detail-value">#10b981</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">RGB</div>
+                <div class="detail-value">16, 185, 129</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Finish</div>
+                <div class="detail-value">Matte</div>
+              </div>
+            </div>
+            <p class="mt-4 mb-0">
+              <strong>Application:</strong> Living rooms, nature-inspired
+              spaces, office
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+            <button type="button" class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 4: Sunset Orange -->
+    <div
+      class="modal fade"
+      id="paintModal4"
+      tabindex="-1"
+      aria-labelledby="paintModal4Label"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="paintModal4Label">Sunset Orange</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div
+              class="modal-color-preview"
+              style="
+                background: linear-gradient(135deg, #f97316 0%, #fb923c 100%);
+              "
+            ></div>
+            <p class="text-muted">
+              A warm and inviting orange that radiates positive energy.
+            </p>
+            <div class="color-details">
+              <div class="detail-item">
+                <div class="detail-label">Color Code</div>
+                <div class="detail-value">SO-2024-004</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Hex Code</div>
+                <div class="detail-value">#f97316</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">RGB</div>
+                <div class="detail-value">249, 115, 22</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Finish</div>
+                <div class="detail-value">Glossy</div>
+              </div>
+            </div>
+            <p class="mt-4 mb-0">
+              <strong>Application:</strong> Kitchens, dining areas, accent walls
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+            <button type="button" class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 5: Royal Purple -->
+    <div
+      class="modal fade"
+      id="paintModal5"
+      tabindex="-1"
+      aria-labelledby="paintModal5Label"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="paintModal5Label">Royal Purple</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div
+              class="modal-color-preview"
+              style="
+                background: linear-gradient(135deg, #8b5cf6 0%, #a78bfa 100%);
+              "
+            ></div>
+            <p class="text-muted">
+              An elegant purple that adds luxury and sophistication.
+            </p>
+            <div class="color-details">
+              <div class="detail-item">
+                <div class="detail-label">Color Code</div>
+                <div class="detail-value">RP-2024-005</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Hex Code</div>
+                <div class="detail-value">#8b5cf6</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">RGB</div>
+                <div class="detail-value">139, 92, 246</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Finish</div>
+                <div class="detail-value">Satin</div>
+              </div>
+            </div>
+            <p class="mt-4 mb-0">
+              <strong>Application:</strong> Bedrooms, luxurious spaces, feature
+              walls
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+            <button type="button" class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 6: Sunshine Yellow -->
+    <div
+      class="modal fade"
+      id="paintModal6"
+      tabindex="-1"
+      aria-labelledby="paintModal6Label"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="paintModal6Label">Sunshine Yellow</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div
+              class="modal-color-preview"
+              style="
+                background: linear-gradient(135deg, #fbbf24 0%, #fcd34d 100%);
+              "
+            ></div>
+            <p class="text-muted">
+              A cheerful yellow that brightens up any room instantly.
+            </p>
+            <div class="color-details">
+              <div class="detail-item">
+                <div class="detail-label">Color Code</div>
+                <div class="detail-value">SY-2024-006</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Hex Code</div>
+                <div class="detail-value">#fbbf24</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">RGB</div>
+                <div class="detail-value">251, 191, 36</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Finish</div>
+                <div class="detail-value">Matte</div>
+              </div>
+            </div>
+            <p class="mt-4 mb-0">
+              <strong>Application:</strong> Children's rooms, sunny spaces,
+              cheerful areas
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+            <button type="button" class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 7: Coral Pink -->
+    <div
+      class="modal fade"
+      id="paintModal7"
+      tabindex="-1"
+      aria-labelledby="paintModal7Label"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="paintModal7Label">Coral Pink</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div
+              class="modal-color-preview"
+              style="
+                background: linear-gradient(135deg, #f472b6 0%, #fb7185 100%);
+              "
+            ></div>
+            <p class="text-muted">
+              A soft and romantic pink perfect for cozy spaces.
+            </p>
+            <div class="color-details">
+              <div class="detail-item">
+                <div class="detail-label">Color Code</div>
+                <div class="detail-value">CP-2024-007</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Hex Code</div>
+                <div class="detail-value">#f472b6</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">RGB</div>
+                <div class="detail-value">244, 114, 182</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Finish</div>
+                <div class="detail-value">Satin</div>
+              </div>
+            </div>
+            <p class="mt-4 mb-0">
+              <strong>Application:</strong> Bedrooms, romantic spaces, nursery
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+            <button type="button" class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 8: Midnight Navy -->
+    <div
+      class="modal fade"
+      id="paintModal8"
+      tabindex="-1"
+      aria-labelledby="paintModal8Label"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="paintModal8Label">Midnight Navy</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div
+              class="modal-color-preview"
+              style="
+                background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
+              "
+            ></div>
+            <p class="text-muted">
+              A deep navy that creates a sophisticated ambiance.
+            </p>
+            <div class="color-details">
+              <div class="detail-item">
+                <div class="detail-label">Color Code</div>
+                <div class="detail-value">MN-2024-008</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Hex Code</div>
+                <div class="detail-value">#1e3a8a</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">RGB</div>
+                <div class="detail-value">30, 58, 138</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Finish</div>
+                <div class="detail-value">Glossy</div>
+              </div>
+            </div>
+            <p class="mt-4 mb-0">
+              <strong>Application:</strong> Elegant spaces, professional
+              offices, libraries
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+            <button type="button" class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 9: Mint Breeze -->
+    <div
+      class="modal fade"
+      id="paintModal9"
+      tabindex="-1"
+      aria-labelledby="paintModal9Label"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="paintModal9Label">Mint Breeze</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div
+              class="modal-color-preview"
+              style="
+                background: linear-gradient(135deg, #6ee7b7 0%, #86efac 100%);
+              "
+            ></div>
+            <p class="text-muted">
+              A refreshing mint that creates a calm atmosphere.
+            </p>
+            <div class="color-details">
+              <div class="detail-item">
+                <div class="detail-label">Color Code</div>
+                <div class="detail-value">MB-2024-009</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Hex Code</div>
+                <div class="detail-value">#6ee7b7</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">RGB</div>
+                <div class="detail-value">110, 231, 183</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Finish</div>
+                <div class="detail-value">Matte</div>
+              </div>
+            </div>
+            <p class="mt-4 mb-0">
+              <strong>Application:</strong> Spa-like spaces, bathrooms, wellness
+              areas
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+            <button type="button" class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 10: Charcoal Gray -->
+    <div
+      class="modal fade"
+      id="paintModal10"
+      tabindex="-1"
+      aria-labelledby="paintModal10Label"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="paintModal10Label">Charcoal Gray</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div
+              class="modal-color-preview"
+              style="
+                background: linear-gradient(135deg, #4b5563 0%, #6b7280 100%);
+              "
+            ></div>
+            <p class="text-muted">
+              A versatile gray that complements any design style.
+            </p>
+            <div class="color-details">
+              <div class="detail-item">
+                <div class="detail-label">Color Code</div>
+                <div class="detail-value">CG-2024-010</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Hex Code</div>
+                <div class="detail-value">#4b5563</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">RGB</div>
+                <div class="detail-value">75, 85, 99</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Finish</div>
+                <div class="detail-value">Matte</div>
+              </div>
+            </div>
+            <p class="mt-4 mb-0">
+              <strong>Application:</strong> Contemporary spaces, industrial
+              designs, minimalist
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+            <button type="button" class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 11: Lavender Dream -->
+    <div
+      class="modal fade"
+      id="paintModal11"
+      tabindex="-1"
+      aria-labelledby="paintModal11Label"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="paintModal11Label">Lavender Dream</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div
+              class="modal-color-preview"
+              style="
+                background: linear-gradient(135deg, #c084fc 0%, #d8b4fe 100%);
+              "
+            ></div>
+            <p class="text-muted">
+              A soothing lavender that promotes relaxation and peace.
+            </p>
+            <div class="color-details">
+              <div class="detail-item">
+                <div class="detail-label">Color Code</div>
+                <div class="detail-value">LD-2024-011</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Hex Code</div>
+                <div class="detail-value">#c084fc</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">RGB</div>
+                <div class="detail-value">192, 132, 252</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Finish</div>
+                <div class="detail-value">Satin</div>
+              </div>
+            </div>
+            <p class="mt-4 mb-0">
+              <strong>Application:</strong> Meditation rooms, bedrooms,
+              relaxation spaces
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+            <button type="button" class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 12: Terracotta Sunset -->
+    <div
+      class="modal fade"
+      id="paintModal12"
+      tabindex="-1"
+      aria-labelledby="paintModal12Label"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="paintModal12Label">
+              Terracotta Sunset
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div
+              class="modal-color-preview"
+              style="
+                background: linear-gradient(135deg, #dc2626 0%, #ea580c 100%);
+              "
+            ></div>
+            <p class="text-muted">
+              An earthy terracotta that adds warmth and character.
+            </p>
+            <div class="color-details">
+              <div class="detail-item">
+                <div class="detail-label">Color Code</div>
+                <div class="detail-value">TS-2024-012</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Hex Code</div>
+                <div class="detail-value">#dc2626</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">RGB</div>
+                <div class="detail-value">220, 38, 38</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Finish</div>
+                <div class="detail-value">Matte</div>
+              </div>
+            </div>
+            <p class="mt-4 mb-0">
+              <strong>Application:</strong> Rustic spaces, accent walls,
+              Mediterranean design
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+            <button type="button" class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 13: Sky Blue -->
+    <div
+      class="modal fade"
+      id="paintModal13"
+      tabindex="-1"
+      aria-labelledby="paintModal13Label"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="paintModal13Label">Sky Blue</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div
+              class="modal-color-preview"
+              style="
+                background: linear-gradient(135deg, #38bdf8 0%, #7dd3fc 100%);
+              "
+            ></div>
+            <p class="text-muted">
+              A light blue reminiscent of clear summer skies.
+            </p>
+            <div class="color-details">
+              <div class="detail-item">
+                <div class="detail-label">Color Code</div>
+                <div class="detail-value">SB-2024-013</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Hex Code</div>
+                <div class="detail-value">#38bdf8</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">RGB</div>
+                <div class="detail-value">56, 189, 248</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Finish</div>
+                <div class="detail-value">Matte</div>
+              </div>
+            </div>
+            <p class="mt-4 mb-0">
+              <strong>Application:</strong> Outdoor spaces, bright rooms,
+              cheerful interiors
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+            <button type="button" class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 14: Golden Amber -->
+    <div
+      class="modal fade"
+      id="paintModal14"
+      tabindex="-1"
+      aria-labelledby="paintModal14Label"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="paintModal14Label">Golden Amber</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div
+              class="modal-color-preview"
+              style="
+                background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);
+              "
+            ></div>
+            <p class="text-muted">
+              A rich amber that adds warmth and opulence to any space.
+            </p>
+            <div class="color-details">
+              <div class="detail-item">
+                <div class="detail-label">Color Code</div>
+                <div class="detail-value">GA-2024-014</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Hex Code</div>
+                <div class="detail-value">#d97706</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">RGB</div>
+                <div class="detail-value">217, 119, 6</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Finish</div>
+                <div class="detail-value">Glossy</div>
+              </div>
+            </div>
+            <p class="mt-4 mb-0">
+              <strong>Application:</strong> Luxury spaces, warm interiors,
+              feature walls
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+            <button type="button" class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 15: Pearl White -->
+    <div
+      class="modal fade"
+      id="paintModal15"
+      tabindex="-1"
+      aria-labelledby="paintModal15Label"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="paintModal15Label">Pearl White</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div
+              class="modal-color-preview"
+              style="
+                background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+              "
+            ></div>
+            <p class="text-muted">
+              A classic white with a subtle pearl finish for timeless elegance.
+            </p>
+            <div class="color-details">
+              <div class="detail-item">
+                <div class="detail-label">Color Code</div>
+                <div class="detail-value">PW-2024-015</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Hex Code</div>
+                <div class="detail-value">#ffffff</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">RGB</div>
+                <div class="detail-value">255, 255, 255</div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-label">Finish</div>
+                <div class="detail-value">Pearl</div>
+              </div>
+            </div>
+            <p class="mt-4 mb-0">
+              <strong>Application:</strong> Clean spaces, minimalist design,
+              professional areas
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+            <button type="button" class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
